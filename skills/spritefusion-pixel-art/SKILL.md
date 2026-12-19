@@ -39,9 +39,9 @@ Don't substitute a different tool when the request clearly maps to one of these.
 
 The `size` field is a square sprite size: `16`, `24`, `32`, `48`, `64`, `80`, `96`, `112`, or `128` pixels. Set the size with the `size` field, not in the prompt. Ask which size to use only when it can't be inferred from the request.
 
-- `edit_sprite` keeps the size of its first input and takes no `size`.
-- `generate_sprites_in_style` and `create_8_directions` infer the size from their input sprites when `size` is omitted.
-- If a sprite comes back a few pixels off the size asked for (or off its input's, for an edit), such as 117 for 112, don't count it as a failure, and don't retry, rescale, crop, or pad it on your own.
+- `edit_sprite` and `create_8_directions` keep the size of their input sprite and take no `size`.
+- `generate_sprites_in_style` infers the size from its input sprites when `size` is omitted.
+- If a sprite comes back a few pixels off the size asked for (or off its input's, for an edit or 8 directions), such as 117 for 112, don't count it as a failure, and don't retry, rescale, crop, or pad it on your own.
 
 ## Write the prompt
 
