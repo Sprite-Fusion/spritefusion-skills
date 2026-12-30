@@ -34,6 +34,8 @@ Create normal maps for every sprite in assets/sprites.
 Add a fireball effect to my game.
 ```
 
+See [examples with their results](https://www.spritefusion.com/claude-pixel-art-skill).
+
 ## Skills
 
 | Skill | For |
